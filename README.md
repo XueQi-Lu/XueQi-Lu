@@ -10,6 +10,8 @@
 
 🌸 **妄想少女的秘密基地**站长背后的那个人 · [www.mousou.top](https://www.mousou.top)
 
+[![Site](https://img.shields.io/badge/小屋-mousou.top-ec4899?style=flat-square&logo=cloudflare&logoColor=white)](https://www.mousou.top) [![X](https://img.shields.io/badge/X-%40Xue__Qi__Lu-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Xue_Qi_Lu) ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=XueQi-Lu.XueQi-Lu&left_color=%23161b22&right_color=%23ec4899)
+
 </div>
 
 ---
@@ -54,6 +56,8 @@
 
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=XueQi-Lu&theme=tokyonight&hide_border=true&background=0d1117" />
+
+<img src="https://raw.githubusercontent.com/XueQi-Lu/XueQi-Lu/output/snake.svg" alt="contribution snake" />
 
 </div>
 
