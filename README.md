@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b2e,50:7c3aed,100:ec4899&height=180&section=header&text=XueQi-Lu&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20small%20worlds%20with%20code%20%26%20AI&descAlignY=58&descSize=16" width="100%" />
+<img src="./banner.webp" width="100%" />
+
+# XueQi-Lu
+
+*Building small worlds with code & AI*
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=900&color=EC4899&center=true&vCenter=true&width=640&lines=Indie+developer+%7C+AI+tooling+enthusiast;Cloudflare+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Kotlin;Games%2C+anime%2C+and+small+worlds+that+feel+alive)](https://www.mousou.top)
 
@@ -59,6 +63,6 @@
 
 *小屋的灯一直亮着，欢迎来坐坐 🌸*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:7c3aed,100:1a1b2e&height=90&section=footer" width="100%" />
+
 
 </div>
