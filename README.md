@@ -52,8 +52,6 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=XueQi-Lu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XueQi-Lu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=XueQi-Lu&theme=tokyonight&hide_border=true&background=0d1117" />
 
