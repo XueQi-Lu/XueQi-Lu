@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner-v11.webp" width="100%" />
+<img src="./banner-v12.webp" width="100%" />
 
 # XueQi-Lu
 
