@@ -41,14 +41,14 @@
 | 项目 | 是什么 |
 |---|---|
 | 🌸 [mousou.top](https://www.mousou.top) | 个人综合站：博客 · 追番 · 相册 · 电台 · 留言板，Cloudflare Pages + Functions + D1，前端零框架零依赖 |
-| 🎬 [LumenPlayer](https://github.com/XueQi-Lu/LumenPlayer) | Android 本地视频播放器，Kotlin + Compose + Media3，DLNA 投屏与 libVLC 兼容模式 |
-| 📥 [bili-extractor](https://github.com/XueQi-Lu/bili-extractor) | Windows 原生桌面工具，粘贴 B 站链接提取视频 / 音频 / 封面，本地运行 |
-| 🧩 [m-fold](https://github.com/XueQi-Lu/m-fold) | Windows 桌面工具：多账号切换、额度查看与线路管理 |
-| 🎋 [qingzhu-bbs](https://github.com/XueQi-Lu/qingzhu-bbs) | 终端风匿名论坛，Cloudflare Pages Functions + D1 + R2 |
-| 🕹️ [pixel-caoge](https://github.com/XueQi-Lu/pixel-caoge) | 像素终端风个人作品集模板，Vite + React + TypeScript |
-| 📖 [personal-blog](https://github.com/XueQi-Lu/personal-blog) | 手账拼贴风个人博客，Next.js 15，运行时零第三方请求 |
-| ⚔️ [zhuxian-characters](https://github.com/XueQi-Lu/zhuxian-characters) | 《诛仙》角色蒸馏：Agent Skill 包 + SillyTavern 角色卡 |
-| 🎩 [lord-of-mysteries-characters](https://github.com/XueQi-Lu/lord-of-mysteries-characters) | 《诡秘之主》角色蒸馏：Agent Skill 包 + SillyTavern 角色卡 |
+| 🎬 [LumenPlayer](https://github.com/XueQi-Lu/LumenPlayer) ![stars](https://img.shields.io/github/stars/XueQi-Lu/LumenPlayer?style=flat-square&color=ec4899&label=%E2%98%85) | Android 本地视频播放器，Kotlin + Compose + Media3，DLNA 投屏与 libVLC 兼容模式 |
+| 📥 [bili-extractor](https://github.com/XueQi-Lu/bili-extractor) ![stars](https://img.shields.io/github/stars/XueQi-Lu/bili-extractor?style=flat-square&color=ec4899&label=%E2%98%85) | Windows 原生桌面工具，粘贴 B 站链接提取视频 / 音频 / 封面，本地运行 |
+| 🧩 [m-fold](https://github.com/XueQi-Lu/m-fold) ![stars](https://img.shields.io/github/stars/XueQi-Lu/m-fold?style=flat-square&color=ec4899&label=%E2%98%85) | Windows 桌面工具：多账号切换、额度查看与线路管理 |
+| 🎋 [qingzhu-bbs](https://github.com/XueQi-Lu/qingzhu-bbs) ![stars](https://img.shields.io/github/stars/XueQi-Lu/qingzhu-bbs?style=flat-square&color=ec4899&label=%E2%98%85) | 终端风匿名论坛，Cloudflare Pages Functions + D1 + R2 |
+| 🕹️ [pixel-caoge](https://github.com/XueQi-Lu/pixel-caoge) ![stars](https://img.shields.io/github/stars/XueQi-Lu/pixel-caoge?style=flat-square&color=ec4899&label=%E2%98%85) | 像素终端风个人作品集模板，Vite + React + TypeScript |
+| 📖 [personal-blog](https://github.com/XueQi-Lu/personal-blog) ![stars](https://img.shields.io/github/stars/XueQi-Lu/personal-blog?style=flat-square&color=ec4899&label=%E2%98%85) | 手账拼贴风个人博客，Next.js 15，运行时零第三方请求 |
+| ⚔️ [zhuxian-characters](https://github.com/XueQi-Lu/zhuxian-characters) ![stars](https://img.shields.io/github/stars/XueQi-Lu/zhuxian-characters?style=flat-square&color=ec4899&label=%E2%98%85) | 《诛仙》角色蒸馏：Agent Skill 包 + SillyTavern 角色卡 |
+| 🎩 [lord-of-mysteries-characters](https://github.com/XueQi-Lu/lord-of-mysteries-characters) ![stars](https://img.shields.io/github/stars/XueQi-Lu/lord-of-mysteries-characters?style=flat-square&color=ec4899&label=%E2%98%85) | 《诡秘之主》角色蒸馏：Agent Skill 包 + SillyTavern 角色卡 |
 
 ### 📊 GitHub 一瞥
 
@@ -64,6 +64,8 @@
 <div align="center">
 
 *小屋的灯一直亮着，欢迎来坐坐 🌸*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ec4899&height=80&section=footer" width="100%" />
 
 
 
